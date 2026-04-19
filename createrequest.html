@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editorial Intelligence - HelpHub AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dbdad6",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f5f3ef",
+                        "outline": "#6c7a77",
+                        "primary": "#006b5f",
+                        "surface-bright": "#fbf9f5",
+                        "on-surface-variant": "#3c4947",
+                        "surface-container-high": "#eae8e4",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#bbcac6",
+                        "secondary-container": "#dde3ed",
+                        "tertiary-fixed-dim": "#ffb59e",
+                        "inverse-surface": "#30312e",
+                        "on-tertiary-fixed": "#3a0b00",
+                        "tertiary-fixed": "#ffdbd0",
+                        "inverse-primary": "#4fdbc8",
+                        "on-tertiary-fixed-variant": "#7c2d11",
+                        "on-surface": "#1b1c1a",
+                        "on-primary-fixed": "#00201c",
+                        "secondary-fixed-dim": "#c1c7d1",
+                        "secondary": "#595f67",
+                        "on-secondary-container": "#5f656d",
+                        "inverse-on-surface": "#f2f0ec",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#9b4426",
+                        "tertiary-container": "#f38764",
+                        "on-primary-fixed-variant": "#005048",
+                        "on-primary-container": "#00423b",
+                        "surface-container": "#f0eeea",
+                        "surface-tint": "#006b5f",
+                        "surface-variant": "#e4e2de",
+                        "primary-container": "#14b8a6",
+                        "primary-fixed-dim": "#4fdbc8",
+                        "on-secondary-fixed": "#161c23",
+                        "background": "#fbf9f5",
+                        "error": "#ba1a1a",
+                        "on-background": "#1b1c1a",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#71f8e4",
+                        "secondary-fixed": "#dde3ed",
+                        "surface-container-highest": "#e4e2de",
+                        "on-tertiary-container": "#6c2106",
+                        "on-error": "#ffffff",
+                        "surface": "#fbf9f5",
+                        "on-secondary-fixed-variant": "#41474f",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f5]/50 backdrop-blur-xl shadow-[0_40px_60px_-5px_rgba(48,49,46,0.06)]">
+<div class="flex justify-between items-center h-20 px-12 max-w-[1440px] mx-auto">
+<div class="flex items-center gap-4">
+<div style  class="w-10 h-10 bg-gradient-to-br from-[#14b8a6] to-[#006b5f] rounded-lg flex items-center justify-center shadow-md">
+<span class="text-white font-extrabold text-xl">H</span>
+</div>
+<span class="text-2xl font-extrabold text-[#30312e] dark:text-[#fbf9f5] tracking-tighter">HelpHub AI</span>
+</div>
+<div class="flex items-center gap-12">
+<div class="hidden md:flex items-center gap-8 font-semibold text-sm tracking-wide">
+<a class="text-[#30312e]/70 dark:text-[#fbf9f5]/70 hover:text-[#006b5f] transition-colors duration-300" href="index.html">Dashboard</a>
+<a class="text-[#30312e]/70 dark:text-[#fbf9f5]/70 hover:text-[#006b5f] transition-colors duration-300" href="explore.html">Explore</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-8 py-3 rounded-full font-bold text-sm tracking-wide scale-95 active:scale-90 transition-transform shadow-lg shadow-primary/20">
+                Create Request
+            </button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-12 max-w-[1440px] mx-auto">
+<!-- Hero Section -->
+<section class="bg-inverse-surface text-inverse-on-surface rounded-xl p-12 mb-12 relative overflow-hidden">
+<div class="relative z-10 max-w-2xl">
+<span class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold text-primary-container mb-4 block">CREATE REQUEST</span>
+<h1 class="text-[3.5rem] font-extrabold leading-[1.1] tracking-tighter mb-6">Turn a rough problem into a clear help request.</h1>
+<p class="text-lg opacity-80 leading-relaxed max-w-xl">
+                Use built-in AI suggestions for category, urgency, tags, and a stronger description rewrite.
+            </p>
+</div>
+<!-- Aesthetic abstract element -->
+<div class="absolute right-0 top-0 w-1/3 h-full bg-gradient-to-l from-primary/10 to-transparent"></div>
+</section>
+<!-- Main Workspace (Form + AI Assistant) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Form Section (Left Card) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-10 shadow-[0_40px_60px_-5px_rgba(48,49,46,0.04)]">
+<div class="space-y-8">
+<!-- Field: Title -->
+<div class="space-y-2">
+<label class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold text-secondary">Title</label>
+<input class="w-full bg-surface-container-low border-none rounded-sm px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container transition-all" type="text" value="System login failure"/>
+</div>
+<!-- Field: Description -->
+<div class="space-y-2">
+<label class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold text-secondary">Description</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-sm px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container transition-all resize-none" rows="4">I can't log in to the dashboard. It just hangs after I enter my password. No error message appears.</textarea>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<!-- Field: Category -->
+<div class="space-y-2">
+<label class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold text-secondary">Category</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low border-none rounded-sm px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container transition-all appearance-none">
+<option>Technical Support</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none opacity-50">expand_more</span>
+</div>
+</div>
+<!-- Field: Urgency -->
+<div class="space-y-2">
+<label class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold text-secondary">Urgency</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low border-none rounded-sm px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container transition-all appearance-none">
+<option>Normal</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none opacity-50">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Field: Tags -->
+<div class="space-y-2">
+<label class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold text-secondary">Tags</label>
+<input class="w-full bg-surface-container-low border-none rounded-sm px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container transition-all" placeholder="Add tags..." type="text"/>
+</div>
+<!-- Actions -->
+<div class="pt-6 flex items-center justify-between">
+<button class="flex items-center gap-2 font-['Manrope'] uppercase tracking-widest text-[10px] font-bold text-primary hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-sm">auto_fix_high</span>
+                        Apply AI suggestions
+                    </button>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-10 py-4 rounded-full font-bold text-sm tracking-wide shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all">
+                        Publish request
+                    </button>
+</div>
+</div>
+</div>
+<!-- AI Assistant Section (Right Card) -->
+<div class="lg:col-span-5 bg-surface-container-low rounded-xl p-10">
+<div class="flex items-center gap-3 mb-8">
+<span class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold text-primary">AI ASSISTANT</span>
+</div>
+<h2 class="text-[2.5rem] font-bold text-on-surface mb-10 tracking-tight leading-none">Smart request guidance</h2>
+<div class="divide-y divide-outline-variant/30">
+<!-- AI Suggestion: Category -->
+<div class="py-6 flex justify-between items-center">
+<span class="text-sm text-secondary">Suggested category</span>
+<span class="font-bold text-on-surface text-sm">Community</span>
+</div>
+<!-- AI Suggestion: Urgency -->
+<div class="py-6 flex justify-between items-center">
+<span class="text-sm text-secondary">Detected urgency</span>
+<span class="font-bold text-on-surface text-sm">Low</span>
+</div>
+<!-- AI Suggestion: Tags -->
+<div class="py-6 flex justify-between items-center">
+<span class="text-sm text-secondary">Suggested tags</span>
+<span class="font-bold text-on-surface text-sm">Add more detail for smarter tags</span>
+</div>
+<!-- AI Suggestion: Rewrite -->
+<div class="py-6 flex gap-8">
+<span class="text-sm text-secondary shrink-0">Rewrite suggestion</span>
+<span class="font-bold text-on-surface text-sm">Start describing the challenge to generate a stronger version.</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- SideNavBar (Hidden on desktop, but present in source) -->
+<aside class="hidden fixed right-0 top-20 h-[calc(100vh-5rem)] w-80 bg-[#f5f3ef] dark:bg-[#30312e] flex-col py-8">
+<div class="px-8 mb-12">
+<div class="w-12 h-12 bg-primary/10 rounded-full mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+</div>
+<h3 class="text-[#30312e] font-bold">The Curator</h3>
+<p class="text-[10px] uppercase tracking-widest font-bold opacity-50">AI Assistant</p>
+</div>
+<div class="flex flex-col gap-2">
+<div class="bg-white dark:bg-[#30312e] text-[#006b5f] rounded-l-full ml-4 pl-4 py-3 flex items-center gap-4">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold">Smart Guidance</span>
+</div>
+<div class="text-[#30312e]/50 dark:text-[#fbf9f5]/50 px-8 py-3 flex items-center gap-4 hover:bg-[#ffffff]/50 transition-colors">
+<span class="material-symbols-outlined">trending_up</span>
+<span class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold">Related Trends</span>
+</div>
+<div class="text-[#30312e]/50 dark:text-[#fbf9f5]/50 px-8 py-3 flex items-center gap-4 hover:bg-[#ffffff]/50 transition-colors">
+<span class="material-symbols-outlined">gavel</span>
+<span class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold">Editorial Rules</span>
+</div>
+<div class="text-[#30312e]/50 dark:text-[#fbf9f5]/50 px-8 py-3 flex items-center gap-4 hover:bg-[#ffffff]/50 transition-colors">
+<span class="material-symbols-outlined">auto_fix_high</span>
+<span class="font-['Manrope'] uppercase tracking-widest text-[10px] font-bold">Quick Drafts</span>
+</div>
+</div>
+</aside>
+</body>
+</html>

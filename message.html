@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#003029",
+                        "secondary-container": "#d9e4eb",
+                        "secondary": "#566066",
+                        "outline": "#6d7a76",
+                        "primary": "#006b5c",
+                        "tertiary-fixed": "#ffdbd2",
+                        "inverse-primary": "#61dac3",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e4e2dd",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-secondary-fixed-variant": "#3e484e",
+                        "on-background": "#1b1c19",
+                        "tertiary-container": "#d9755b",
+                        "on-primary-fixed-variant": "#005045",
+                        "primary-container": "#10a38e",
+                        "secondary-fixed-dim": "#bdc8cf",
+                        "surface-container-low": "#f5f3ee",
+                        "tertiary": "#9a442e",
+                        "surface-bright": "#fbf9f4",
+                        "secondary-fixed": "#d9e4eb",
+                        "primary-fixed": "#7ff7df",
+                        "on-secondary-container": "#5b666c",
+                        "on-primary-fixed": "#00201b",
+                        "surface-container": "#f0eee9",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#30312e",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1b1c19",
+                        "surface-dim": "#dbdad5",
+                        "primary-fixed-dim": "#61dac3",
+                        "tertiary-fixed-dim": "#ffb4a2",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#3c0800",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#7b2e19",
+                        "surface-container-high": "#eae8e3",
+                        "surface": "#fbf9f4",
+                        "on-tertiary-container": "#541102",
+                        "background": "#fbf9f4",
+                        "on-secondary-fixed": "#131d22",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#bccac5",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-surface-variant": "#3d4946",
+                        "surface-tint": "#006b5c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fbf9f4;
+            font-family: 'Manrope', sans-serif;
+            color: #1b1c19;
+            margin: 0;
+        }
+
+        .main-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 48px 48px 48px;
+        }
+
+        /* Top Bar Styles */
+        .top-nav-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            padding: 24px 0;
+            background-color: transparent;
+        }
+
+        .brand-logo {
+            font-size: 1.125rem;
+            font-weight: 800;
+            color: #1b1c19;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-link {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #30312e;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .nav-link:hover {
+            color: #006b5c;
+        }
+
+        .nav-link.active {
+            color: #006b5c;
+            font-weight: 700;
+            border-bottom: 2px solid #006b5c;
+            padding-bottom: 4px;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background-color: #30312e;
+            border-radius: 3rem;
+            padding: 4rem;
+            margin-bottom: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #f2f1ec;
+            line-height: 1.1;
+            max-width: 800px;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-subtitle {
+            font-size: 1.125rem;
+            font-weight: 400;
+            color: #f2f1ec;
+            opacity: 0.8;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        /* Content Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .card {
+            background-color: #f0eee9;
+            border-radius: 3rem;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1b1c19;
+        }
+
+        .section-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05rem;
+            color: #006b5c;
+        }
+
+        /* Messages List */
+        .message-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .message-item {
+            background-color: #ffffff;
+            border-radius: 2rem;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .message-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .sender-name {
+            font-weight: 700;
+            font-size: 1rem;
+            color: #1b1c19;
+        }
+
+        .timestamp {
+            font-size: 0.75rem;
+            color: #5b666c;
+        }
+
+        .message-snippet {
+            font-size: 0.875rem;
+            color: #3d4946;
+            line-height: 1.5;
+        }
+
+        /* Form Styles */
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .form-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #5b666c;
+            text-transform: uppercase;
+            letter-spacing: 0.05rem;
+        }
+
+        .input-field {
+            background-color: #ffffff;
+            border: 1px solid rgba(188, 202, 197, 0.15);
+            border-radius: 1.5rem;
+            padding: 1.25rem;
+            width: 100%;
+            font-family: inherit;
+            font-size: 0.875rem;
+            color: #1b1c19;
+            transition: border-color 0.2s;
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: #006b5c;
+        }
+
+        textarea.input-field {
+            min-height: 200px;
+            resize: none;
+        }
+
+        .send-button {
+            background: linear-gradient(135deg, #006b5c 0%, #10a38e 100%);
+            color: white;
+            border: none;
+            border-radius: 9999px;
+            padding: 1.25rem 2.5rem;
+            font-weight: 700;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .send-button:hover {
+            opacity: 0.9;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 20px;
+    color: var(--primary);
+    text-decoration: none;
+    
+    
+}
+</style>
+    
+</head>
+<body>
+<header class="main-container" >
+<nav class="top-nav-bar">
+<a class="logo" href="#">
+<span style="width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+    color: white;
+    box-shadow: var(--shadow);">H</span> HelpHub
+                </a>
+<div class="nav-links">
+<a href="index.html"
+style="text-decoration:none; color:#10A38E; background:transparent; padding:12px 24px; border-radius:30px; font-family:Manrope,sans-serif; font-size:20px; font-weight:700; transition:0.3s; display:inline-block;"
+onmouseover="this.style.color='#10A38E'; this.style.background='#DDF5EE';"
+onmouseout="this.style.color='#10A38E'; this.style.background='transparent';">
+Dashboard
+</a>
+
+<a href="explore.html"
+style="text-decoration:none; color:#30312e; background:transparent; padding:12px 24px; border-radius:30px; font-family:Manrope,sans-serif; font-size:20px; font-weight:500; transition:0.3s; display:inline-block;"
+onmouseover="this.style.color='#10A38E'; this.style.background='#DDF5EE';"
+onmouseout="this.style.color='#30312e'; this.style.background='transparent';">
+Explore
+</a>
+
+<a href="#"
+style="text-decoration:none; color:#30312e; background:transparent; padding:12px 24px; border-radius:30px; font-family:Manrope,sans-serif; font-size:20px; font-weight:500; transition:0.3s; display:inline-block;"
+onmouseover="this.style.color='#10A38E'; this.style.background='#DDF5EE';"
+onmouseout="this.style.color='#30312e'; this.style.background='transparent';">
+Messages
+</a>
+</div>
+</nav>
+</header>
+<main class="main-container">
+<!-- Hero Section -->
+<section class="hero-section">
+<span class="section-label" style="color: #61dac3;">PLATFORM / OVERVIEW</span>
+<h1 class="hero-title">Keep support moving through direct communication.</h1>
+<p class="hero-subtitle">HelpHub AI connects you directly with the resources and experts you need to solve complex queries instantly.</p>
+</section>
+<!-- Content Grid -->
+<div class="content-grid">
+<!-- Recent Messages Column -->
+<section class="card">
+<div class="card-header">
+<h2 class="card-title">Recent messages</h2>
+<span class="section-label">INTERACTION</span>
+</div>
+<div class="message-list">
+<!-- Message 1 -->
+<div class="message-item">
+<div class="message-top">
+<span class="sender-name">Ayesha Khan</span>
+<span class="timestamp">12:45 PM</span>
+</div>
+<p class="message-snippet">I've reviewed the technical specifications for the new API integration and have a few questions regarding the authentication flow...</p>
+</div>
+<!-- Message 2 -->
+<div class="message-item">
+<div class="message-top">
+<span class="sender-name">Hassan Ali</span>
+<span class="timestamp">Yesterday</span>
+</div>
+<p class="message-snippet">The support ticket regarding the dashboard latency has been updated with the latest logs from the server-side environment...</p>
+</div>
+</div>
+</section>
+<!-- Start a Conversation Column -->
+<section class="card">
+<div class="card-header">
+<h2 class="card-title">Start a conversation</h2>
+<span class="section-label">MESSAGING</span>
+</div>
+<form class="flex flex-col gap-6">
+<div class="form-group">
+<label class="form-label">TO</label>
+<select class="input-field appearance-none cursor-pointer">
+<option>Ayesha Khan</option>
+<option>Hassan Ali</option>
+<option>Technical Support</option>
+</select>
+</div>
+<div class="form-group">
+<label class="form-label">MESSAGE</label>
+<textarea class="input-field" placeholder="Type your query or message here..."></textarea>
+</div>
+<button class="send-button" type="submit">
+                        Send
+                        <span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</section>
+</div>
+</main>
+</body></html>

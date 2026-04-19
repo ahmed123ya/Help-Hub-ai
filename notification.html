@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HelpHub AI - Notifications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#fbfaf2",
+                    "surface-container": "#efeee6",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#d9e4eb",
+                    "primary-fixed": "#89f5e7",
+                    "on-secondary-container": "#5b666c",
+                    "on-primary-fixed": "#00201d",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#30312c",
+                    "primary-fixed-dim": "#6bd8cb",
+                    "tertiary-fixed-dim": "#accebd",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1b1c17",
+                    "surface-dim": "#dbdad3",
+                    "on-tertiary-fixed-variant": "#2e4d40",
+                    "on-tertiary-fixed": "#012116",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#f5fff7",
+                    "background": "#fbfaf2",
+                    "surface-container-high": "#e9e8e1",
+                    "surface": "#fbfaf2",
+                    "on-secondary-fixed": "#131d22",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e3e3db",
+                    "on-surface-variant": "#3d4947",
+                    "surface-tint": "#006a61",
+                    "outline-variant": "#bcc9c6",
+                    "secondary-container": "#d9e4eb",
+                    "secondary": "#566066",
+                    "outline": "#6d7a77",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#f4fffc",
+                    "tertiary-fixed": "#c7ebd8",
+                    "inverse-primary": "#6bd8cb",
+                    "on-primary": "#ffffff",
+                    "primary": "#00685f",
+                    "on-secondary-fixed-variant": "#3e484e",
+                    "on-background": "#1b1c17",
+                    "tertiary-container": "#5b7b6c",
+                    "surface-variant": "#e3e3db",
+                    "inverse-on-surface": "#f2f1e9",
+                    "primary-container": "#008378",
+                    "on-primary-fixed-variant": "#005049",
+                    "secondary-fixed-dim": "#bdc8cf",
+                    "tertiary": "#436254",
+                    "surface-container-low": "#f5f4ec"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .tonal-transition { transition: background-color 0.3s ease; }
+        .gradient-mesh {
+            background: radial-gradient(at 0% 0%, #fbfaf2 0%, transparent 50%),
+                        radial-gradient(at 100% 0%, #e9e8e1 0%, transparent 50%),
+                        radial-gradient(at 100% 100%, #d9e4eb 0%, transparent 50%),
+                        radial-gradient(at 0% 100%, #f5f4ec 0%, transparent 50%);
+            background-color: #fbfaf2;
+        }
+    </style>
+</head>
+<body class="bg-surface-bright min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fbfaf2]/80 backdrop-blur-[24px] shadow-[0_12px_40px_rgba(31,41,46,0.06)] tonal-transition">
+<div class="flex justify-between items-center px-6 md:px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-zinc-900">HelpHub AI</div>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-zinc-500 hover:text-zinc-900 transition-all duration-300 font-['Plus_Jakarta_Sans'] text-sm tracking-wide font-medium" href="index.html">Dashboard</a>
+<a class="text-zinc-500 hover:text-zinc-900 transition-all duration-300 font-['Plus_Jakarta_Sans'] text-sm tracking-wide font-medium" href="explore.html">Explore</a>
+<a class="text-[#0D9488] font-bold border-b-2 border-[#0D9488] pb-1 font-['Plus_Jakarta_Sans'] text-sm tracking-wide" href="#">Notifications</a>
+<div class="flex items-center space-x-4 ml-4">
+
+
+</div>
+</nav>
+<!-- Mobile Toggle -->
+<button class="md:hidden p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-32 pb-20 px-4 md:px-6 flex justify-center items-start min-h-screen gradient-mesh">
+<!-- Main Container -->
+<div class="w-full max-w-4xl bg-surface-container-lowest rounded-lg shadow-[0_12px_40px_rgba(31,41,46,0.06)] overflow-hidden">
+<!-- Contextual Header -->
+<div class="bg-[#1F292E] p-8 md:p-12 text-center md:text-left">
+<h2 class="text-white text-xl md:text-2xl font-semibold leading-relaxed">
+                    Stay updated on requests, helpers, and trust signals.
+                </h2>
+</div>
+<!-- Content Area -->
+<div class="p-8 md:p-12">
+<div class="flex items-center justify-between mb-10">
+<h1 class="text-3xl font-bold tracking-tight text-[#1F292E] font-headline">Notification feed</h1>
+<button class="text-sm font-bold text-primary uppercase tracking-widest hover:opacity-80 transition-opacity">
+                        Mark all as read
+                    </button>
+</div>
+<!-- Notifications List -->
+<div class="space-y-4">
+<!-- Notification Item 1 -->
+<div class="group flex flex-col md:flex-row md:items-center justify-between p-6 rounded-lg bg-surface-bright border border-outline-variant/15 hover:bg-surface-container-low transition-all duration-300">
+<div class="flex items-start space-x-4">
+<div class="mt-1 flex-shrink-0 w-10 h-10 rounded-full bg-[#0D9488]/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[#0D9488]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#1F292E]">"Need help" was marked as solved</h3>
+<p class="text-sm text-secondary font-medium tracking-wide">Status • Just now</p>
+</div>
+</div>
+<div class="mt-4 md:mt-0 flex items-center">
+<span class="px-4 py-1.5 rounded-full bg-[#0D9488] text-white text-xs font-black uppercase tracking-widest shadow-sm">Unread</span>
+</div>
+</div>
+<!-- Notification Item 2 -->
+<div class="group flex flex-col md:flex-row md:items-center justify-between p-6 rounded-lg bg-surface-bright border border-outline-variant/15 hover:bg-surface-container-low transition-all duration-300">
+<div class="flex items-start space-x-4">
+<div class="mt-1 flex-shrink-0 w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">handshake</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#1F292E]">Ayesha Khan offered help on "Need help"</h3>
+<p class="text-sm text-secondary font-medium tracking-wide">Match • Just now</p>
+</div>
+</div>
+<div class="mt-4 md:mt-0 flex items-center">
+<span class="px-4 py-1.5 rounded-full bg-[#0D9488] text-white text-xs font-black uppercase tracking-widest shadow-sm">Unread</span>
+</div>
+</div>
+<!-- Notification Item 3 -->
+<div class="group flex flex-col md:flex-row md:items-center justify-between p-6 rounded-lg bg-surface-bright border border-outline-variant/15 hover:bg-surface-container-low transition-all duration-300">
+<div class="flex items-start space-x-4">
+<div class="mt-1 flex-shrink-0 w-10 h-10 rounded-full bg-primary-fixed-dim/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#1F292E]">Your request "Need help" is now live</h3>
+<p class="text-sm text-secondary font-medium tracking-wide">Request • Just now</p>
+</div>
+</div>
+<div class="mt-4 md:mt-0 flex items-center">
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-secondary text-xs font-black uppercase tracking-widest">Read</span>
+</div>
+</div>
+<!-- Notification Item 4 -->
+<div class="group flex flex-col md:flex-row md:items-center justify-between p-6 rounded-lg bg-surface-bright border border-outline-variant/15 hover:bg-surface-container-low transition-all duration-300">
+<div class="flex items-start space-x-4">
+<div class="mt-1 flex-shrink-0 w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#1F292E]">Reputation: Your trust score increased after a solved request</h3>
+<p class="text-sm text-secondary font-medium tracking-wide">Reputation • 1 hr ago</p>
+</div>
+</div>
+<div class="mt-4 md:mt-0 flex items-center">
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-secondary text-xs font-black uppercase tracking-widest">Read</span>
+</div>
+</div>
+<!-- Notification Item 5 -->
+<div class="group flex flex-col md:flex-row md:items-center justify-between p-6 rounded-lg bg-[#0D9488]/5 border-2 border-[#0D9488]/10 hover:bg-[#0D9488]/10 transition-all duration-300">
+<div class="flex items-start space-x-4">
+<div class="mt-1 flex-shrink-0 w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="pr-4">
+<h3 class="text-lg font-bold text-[#1F292E]">AI Insight: AI Center detected rising demand for interview prep</h3>
+<p class="text-sm text-[#00685f] font-medium tracking-wide">Insight • Today</p>
+</div>
+</div>
+<div class="mt-4 md:mt-0 flex items-center">
+<span class="px-4 py-1.5 rounded-full bg-[#0D9488] text-white text-xs font-black uppercase tracking-widest shadow-sm">Unread</span>
+</div>
+</div>
+</div>
+<!-- Load More / Footer -->
+<div class="mt-12 text-center">
+<button class="text-secondary font-bold text-sm uppercase tracking-[0.15em] flex items-center justify-center mx-auto space-x-2 hover:text-[#1F292E] transition-colors">
+<span>Load older notifications</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md px-6 py-4 flex justify-around items-center border-t border-outline-variant/10 z-50">
+<div class="flex flex-col items-center space-y-1 text-zinc-500">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Dashboard</span>
+</div>
+<div class="flex flex-col items-center space-y-1 text-zinc-500">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Explore</span>
+</div>
+<div class="flex flex-col items-center space-y-1 text-[#0D9488]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Alerts</span>
+</div>
+<div class="flex flex-col items-center space-y-1 text-zinc-500">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</div>
+</nav>
+</body></html>

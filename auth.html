@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Authenticate | HelpHub AI</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#006b62",
+                        "inverse-on-surface": "#9e9d99",
+                        "background": "#fbf9f5",
+                        "surface-container-low": "#f5f4ef",
+                        "secondary-fixed": "#cce8e3",
+                        "on-background": "#31332f",
+                        "primary-fixed": "#89f5e7",
+                        "on-error": "#fff7f6",
+                        "on-secondary": "#e3fff9",
+                        "primary-container": "#89f5e7",
+                        "primary-fixed-dim": "#7ae7d8",
+                        "surface-container-high": "#e9e8e3",
+                        "error": "#a83836",
+                        "secondary-container": "#cce8e3",
+                        "on-primary-container": "#005c54",
+                        "inverse-primary": "#91feef",
+                        "on-tertiary-fixed": "#084355",
+                        "surface-variant": "#e3e3dc",
+                        "secondary": "#4b6460",
+                        "surface-container-highest": "#e3e3dc",
+                        "on-surface-variant": "#5e605b",
+                        "primary": "#006b62",
+                        "surface-container": "#efeee9",
+                        "on-primary": "#e2fff9",
+                        "error-dim": "#67040d",
+                        "tertiary": "#346578",
+                        "outline": "#7a7b76",
+                        "primary-dim": "#005e56",
+                        "on-surface": "#31332f",
+                        "secondary-fixed-dim": "#bedad5",
+                        "error-container": "#fa746f",
+                        "surface-bright": "#fbf9f5",
+                        "secondary-dim": "#3f5854",
+                        "surface-dim": "#dadad4",
+                        "tertiary-fixed": "#b6e7fe",
+                        "tertiary-container": "#b6e7fe",
+                        "on-secondary-fixed": "#2b4440",
+                        "on-secondary-fixed-variant": "#47605c",
+                        "outline-variant": "#b2b2ad",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-dim": "#27596c",
+                        "on-tertiary-container": "#235669",
+                        "on-tertiary-fixed-variant": "#2e6073",
+                        "on-error-container": "#6e0a12",
+                        "surface": "#fbf9f5",
+                        "on-primary-fixed-variant": "#00675e",
+                        "on-tertiary": "#f2faff",
+                        "inverse-surface": "#0e0e0d",
+                        "on-primary-fixed": "#004841",
+                        "on-secondary-container": "#3d5653",
+                        "tertiary-fixed-dim": "#a8d9ef"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background: radial-gradient(circle at 10% 20%, rgba(137, 245, 231, 0.15) 0%, transparent 40%),
+                        radial-gradient(circle at 90% 80%, rgba(250, 116, 111, 0.1) 0%, transparent 40%),
+                        #fbf9f5;
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface antialiased min-h-screen">
+<!-- TopAppBar - Suppressed context check: This is an auth page, but per instructions, TopNavBar components are anchors. 
+         However, the system mandates suppressing shell for Transactional pages. 
+         Given the user prompt explicitly requested COMPONENT_8 as a Header, it will be included but simplified for the auth flow. -->
+<header class="sticky top-0 w-full z-50 bg-[#fbf9f5]/80 backdrop-blur-md font-['Plus_Jakarta_Sans'] tracking-tight antialiased">
+<nav class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+   <div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-on-primary text-xl" data-icon="hub">hub</span>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] tracking-tight text-xl font-bold text-teal-700 dark:text-teal-500">HelpHub AI</h1>
+</div>     
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#5e605b] font-medium pb-1 hover:text-[#006b62] transition-all duration-300" href="index.html">Home</a>
+<a class="text-[#5e605b] font-medium pb-1 hover:text-[#006b62] transition-all duration-300" href="explore.html">Explore</a>
+<a class="text-[#5e605b] font-medium pb-1 hover:text-[#006b62] transition-all duration-300" href="ranking.html">Leaderboard</a>
+</div>
+<div class="flex items-center gap-4">
+
+</div>
+</nav>
+</header>
+<main class="flex flex-col items-center justify-center min-h-[calc(100vh-100px)] p-6">
+<!-- Auth Container -->
+<div class="w-full max-w-5xl grid md:grid-cols-2 rounded-xl overflow-hidden shadow-[0_32px_64px_-12px_rgba(49,51,47,0.08)] bg-surface-container-lowest">
+<!-- Left Panel: Community Access -->
+<div class="bg-[#064E3B] p-12 lg:p-16 flex flex-col justify-between relative overflow-hidden">
+<!-- Decorative element -->
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-primary-dim rounded-full opacity-20 blur-3xl"></div>
+<div class="relative z-10">
+<span class="font-label text-xs font-extrabold tracking-[0.2em] text-primary-fixed opacity-90 uppercase">
+                        COMMUNITY ACCESS
+                    </span>
+<h1 class="font-headline text-4xl lg:text-5xl font-bold text-white mt-6 mb-8 leading-[1.1] tracking-tight">
+                        Enter the support network.
+                    </h1>
+<p class="text-on-primary opacity-80 text-lg leading-relaxed mb-12">
+                        Choose a demo identity, set your role, and jump into a multi-page product flow designed for asking, offering, and tracking help with a premium interface.
+                    </p>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed mt-1" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-white/90 font-medium">Role-based entry for Need Help, Can Help, or Both</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed mt-1" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-white/90 font-medium">Direct path into dashboard, requests, AI Center, and community feed</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed mt-1" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-white/90 font-medium">Persistent demo session powered by LocalStorage</span>
+</li>
+</ul>
+</div>
+<div class="mt-16 pt-8 border-t border-white/10 relative z-10">
+<div class="flex items-center gap-4">
+
+</div>
+</div>
+</div>
+<!-- Right Panel: Login/Signup -->
+<div class="bg-surface p-12 lg:p-16 flex flex-col justify-center">
+<div class="mb-10">
+<span class="font-label text-xs font-extrabold tracking-[0.2em] text-primary uppercase">
+                        LOGIN / SIGNUP
+                    </span>
+<h2 class="font-headline text-3xl font-bold text-on-surface mt-4 tracking-tight">
+                        Authenticate your community profile
+                    </h2>
+</div>
+<form class="space-y-8" onsubmit="return false;">
+<!-- Demo User Selection -->
+<div class="space-y-3">
+<label class="font-label text-sm font-bold text-on-surface-variant uppercase tracking-wider">Select demo user</label>
+<div class="relative">
+<select class="w-full h-14 px-6 appearance-none bg-surface-container-low border-none rounded-2xl focus:ring-2 focus:ring-primary text-on-surface font-medium transition-all">
+<option>Ayesha Khan</option>
+<option>Marcus Thorne</option>
+<option>Elena Rodriguez</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<!-- Role Selection -->
+<div class="space-y-3">
+<label class="font-label text-sm font-bold text-on-surface-variant uppercase tracking-wider">Role selection</label>
+<div class="relative">
+<select class="w-full h-14 px-6 appearance-none bg-surface-container-low border-none rounded-2xl focus:ring-2 focus:ring-primary text-on-surface font-medium transition-all">
+<option>Both</option>
+<option>Need Help</option>
+<option>Can Help</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<!-- Dual Fields -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-3">
+<label class="font-label text-sm font-bold text-on-surface-variant uppercase tracking-wider">Email</label>
+<input class="w-full h-14 px-6 bg-surface-container-low border-none rounded-2xl focus:ring-2 focus:ring-primary text-on-surface font-medium transition-all" type="email" value="community@helphub.ai"/>
+</div>
+<div class="space-y-3">
+<label class="font-label text-sm font-bold text-on-surface-variant uppercase tracking-wider">Password</label>
+<input class="w-full h-14 px-6 bg-surface-container-low border-none rounded-2xl focus:ring-2 focus:ring-primary text-on-surface font-medium transition-all" type="password" value="password123"/>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-6">
+<button class="w-full h-16 bg-gradient-to-r from-primary to-primary-dim text-on-primary rounded-full font-bold text-lg flex items-center justify-center gap-3 hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-1 transition-all active:scale-95 group">
+                            Continue to dashboard
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">chevron_right</span>
+</button>
+</div>
+
+</form>
+</div>
+</div>
+<!-- Footer / Credits -->
+<div class="mt-12 text-center">
+<p class="text-on-surface-variant/60 text-sm font-medium">
+                © 2024 HelpHub AI. Secure demonstration environment.
+            </p>
+</div>
+</main>
+<!-- Background Decoration -->
+<div class="fixed top-0 right-0 -z-10 w-[500px] h-[500px] bg-[#89f5e7]/10 blur-[120px] rounded-full pointer-events-none"></div>
+<div class="fixed bottom-0 left-0 -z-10 w-[600px] h-[600px] bg-[#fa746f]/5 blur-[150px] rounded-full pointer-events-none"></div>
+<script src="app.js"></script>
+</body></html>

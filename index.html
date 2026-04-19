@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HelpHub AI | Recreated Landing Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --bg: #fafaf1;
+            --primary: #01261f;
+            --secondary: #555f70;
+            --white: #ffffff;
+            --card-bg: #ffffff;
+            --container-w: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .left{
+            background-color: white;
+            border-radius: 32px;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top left, rgba(16, 185, 129, 0.12), transparent 30%), radial-gradient(circle at top right, rgba(245, 158, 11, 0.16), transparent 28%), linear-gradient(180deg, #f7f0e6 0%, #f4efe6 52%, #efe7da 100%);
+            color: #1a1c17;
+            line-height: 1.5;
+        }
+
+        h1, h2, h3, .logo, .btn {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .container {
+            max-width: var(--container-w);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(250, 250, 241, 0.5);
+            z-index: 1000;
+            /* border-bottom: 1px solid rgba(0,0,0,0.0.88);
+             backdrop-filter: blur(10px) */
+             
+           
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+                        background: rgba(250, 250, 241, 0.8);
+
+             border-bottom: 1px solid rgba(0,0,0,0.0.88);
+             backdrop-filter: blur(10px)
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 800;
+            font-size: 20px;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .logo span {
+            background: var(--primary);
+            color: white;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 6px;
+           
+        }
+
+        .menu {
+            display: flex;
+            gap: 24px;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: var(--secondary);
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .menu a.active {
+            color: var(--primary);
+            padding-bottom: 4px;
+        }
+
+        .navbar .actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* Buttons */
+        .btn {
+            padding: 12px 24px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: none;
+            border-radius: 50px;
+            radial-gradient: (circle at top left, rgba(16, 185, 129, 0.12), transparent 30%), radial-gradient(circle at top right, rgba(245, 158, 11, 0.16), transparent 28%), linear-gradient(180deg, #f7f0e6 0%, #f4efe6 52%, #efe7da 100%);
+        }
+.menu a:hover{
+background: rgba(15, 118, 110, 0.1);
+ border-radius: 999px; padding: 5px; font-weight: 700; cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+
+}
+        .btn-primary {
+               background: linear-gradient(135deg, var(--primary) 0%, #14b8a6 100%);
+            color: white;
+        }
+
+        .btn-outline {
+            background: #c5eadf;
+            color: #2b4d44;
+        }
+
+        .btn-text {
+            background: transparent;
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: 140px;
+            padding-bottom: 80px;
+        }
+
+        .hero .container {
+            display: flex;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero .left {
+            flex: 1;
+        }
+
+        .hero .right {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .tag-event {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #eeeee5;
+            padding: 4px 12px;
+            border-radius: 100px;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .tag-event::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            font-weight: 800;
+            line-height: 1.1;
+            color: var(--primary);
+            margin-bottom: 24px;
+            letter-spacing: -0.03em;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: var(--secondary);
+            max-width: 540px;
+            margin-bottom: 40px;
+        }
+
+        .hero .cta-group {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 60px;
+        }
+
+        .stats {
+            display: flex;
+            gap: 40px;
+            border-top: 1px solid #eeeee5;
+            padding-top: 32px;
+        }
+
+        .stat-item h3 {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .stat-item p {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+            margin-top: 4px;
+            color: var(--secondary);
+        }
+
+        /* Hero Right Card */
+        .box-tall {
+            background: linear-gradient(135deg, #01261f 0%, #1a3c34 100%);
+            border-radius: 24px;
+            padding: 48px;
+            width: 100%;
+            max-width: 440px;
+            color: white;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+
+        }
+
+        .box-tall span.label {
+            font-size: 10px;
+            letter-spacing: 0.2em;
+            font-weight: 700;
+            color: #c5eadf;
+            display: block;
+            margin-bottom: 16px;
+        }
+
+        .box-tall h2 {
+            font-size: 28px;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .box-tall p {
+            font-size: 14px;
+            color: #83a69c;
+            margin-bottom: 40px;
+        }
+
+        .stacked-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .mini-card {
+            background-color: rgba(255, 250, 243, 0.88);
+            color: black;
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            text-align: left;
+            gap: 16px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .mini-card .icon {
+            color: #c5eadf;
+        }
+
+        .mini-card h4 {
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .mini-card p {
+            font-size: 10px;
+            
+            margin: 0;
+            color: black;
+            letter-spacing: 0.1em;
+        }
+
+        /* Section Commons */
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            margin-bottom: 60px;
+        }
+
+        .section-header span {
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            color: var(--primary);
+            text-transform: uppercase;
+        }
+
+        .section-header h2 {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--primary);
+            margin-top: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        /* Core Flow */
+        .section-flow {
+            background-color: #f4f4eb;
+        }
+
+        .flow-container {
+            display: flex;
+            gap: 32px;
+        }
+
+        .card-flow {
+            flex: 1;
+           background-color: #f4efe6;
+            padding: 40px;
+            border-radius: 16px;
+            /* box-shadow: 0 10px 30px rgba(0,0,0,0.02); */
+            box-shadow: 0 24px 60px rgba(17, 33, 29, 0.12);
+        }
+
+        .card-flow .icon-box {
+            width: 48px;
+            height: 48px;
+            background: #eeeee5;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 32px;
+            color: var(--primary);
+        }
+
+        .card-flow h3 {
+            font-size: 20px;
+            margin-bottom: 16px;
+            color: var(--primary);
+        }
+
+        .card-flow p {
+            font-size: 14px;
+            color: var(--secondary);
+            line-height: 1.6;
+        }
+
+        /* Featured Requests */
+        .requests-container {
+            display: flex;
+            gap: 32px;
+        }
+
+        .card-request {
+            flex: 1;
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+        }
+
+        .card-request .thumb {
+            height: 200px;
+            position: relative;
+        }
+
+        .card-request .thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card-request .thumb .overlay-tags {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            display: flex;
+            border-radius: 32px;
+            background: linear-gradient(160deg, rgba(255, 250, 243, 0.9) 0%, rgba(246, 240, 230, 0.85) 100%);
+            gap: 8px;
+        }
+
+        .tag {
+            font-size: 10px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 100px;
+            text-transform: uppercase;
+        }
+
+        .tag-blue { background: #d6e0f4; color: #596374; }
+        .tag-red { background: #ffdad6; color: #93000a; }
+        .tag-green { background: #c5eadf; color: #2b4d44; }
+
+        .card-request .content {
+            padding: 32px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-request h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: var(--primary);
+        }
+
+        .card-request p {
+            font-size: 14px;
+            color: var(--secondary);
+            margin-bottom: 24px;
+            flex-grow: 1;
+        }
+
+        .card-request .footer-card {
+            padding-top: 24px;
+            border-top: 1px solid #eeeee5;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .user-info img {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+        }
+
+        .user-info .name {
+            font-size: 12px;
+            font-weight: 700;
+            display: block;
+        }
+
+        .user-info .loc {
+            font-size: 10px;
+            color: var(--secondary);
+        }
+
+        .solved-card {
+            opacity: 0.7;
+        }
+
+        .solved-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(1, 38, 31, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .solved-badge {
+            background: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-weight: 800;
+            font-family: 'Manrope';
+            color: var(--primary);
+        }
+
+        /* CTA Section */
+        .section-cta {
+            padding-bottom: 100px;
+        }
+
+        .cta-box {
+            background: linear-gradient(135deg, #01261f 0%, #1a3c34 100%);
+            border-radius: 32px;
+            padding: 80px 40px;
+            text-align: center;
+            color: white;
+        }
+
+        .cta-box h2 {
+            font-size: 56px;
+            font-weight: 800;
+            max-width: 800px;
+            margin: 0 auto 24px;
+            line-height: 1.1;
+        }
+
+        .cta-box p {
+            font-size: 20px;
+            color: #83a69c;
+            margin-bottom: 40px;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 60px 0;
+            border-top: 1px solid #eeeee5;
+        }
+
+        .footer .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer .brand h4 {
+            font-size: 18px;
+            color: var(--primary);
+        }
+
+        .footer .brand p {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--secondary);
+            margin-top: 8px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 32px;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            color: var(--secondary);
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+/* ===== RESPONSIVE CODE ONLY ===== */
+
+/* Prevent horizontal scroll */
+html, body{
+  overflow-x:hidden;
+}
+
+img{
+  max-width:100%;
+  height:auto;
+}
+
+/* =========================
+   TABLET VIEW
+========================= */
+@media (max-width: 992px){
+
+  .container{
+    padding: 0 20px;
+  }
+
+  .navbar .container{
+    flex-wrap: wrap;
+    height: auto;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+
+  .menu{
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .actions{
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .hero .container{
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero .left,
+  .hero .right{
+    width: 100%;
+  }
+
+  .hero p{
+    max-width: 100%;
+    margin: auto;
+  }
+
+  .hero .cta-group{
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .stats{
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .box-tall{
+    max-width: 100%;
+  }
+
+  .flow-container,
+  .requests-container,
+  .card-grid{
+    flex-direction: column;
+  }
+
+  .section-header h2{
+    font-size: 40px;
+  }
+
+  .cta-box h2{
+    font-size: 42px;
+  }
+}
+
+/* =========================
+   MOBILE VIEW
+========================= */
+@media (max-width: 768px){
+
+  .navbar{
+    position: sticky;
+    top: 0;
+  }
+
+  .navbar .container{
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .menu{
+    justify-content: center;
+    width: 100%;
+  }
+
+  .menu a{
+    font-size: 13px;
+  }
+
+  .actions{
+    justify-content: center;
+    width: 100%;
+  }
+
+  .btn{
+    padding: 10px 18px;
+    font-size: 13px;
+  }
+
+  .hero{
+    padding-top: 120px;
+    padding-bottom: 60px;
+  }
+
+  .hero h1{
+    font-size: 42px;
+    line-height: 1.15;
+  }
+
+  .hero p{
+    font-size: 16px;
+  }
+
+  .section{
+    padding: 70px 0;
+  }
+
+  .section-header h2{
+    font-size: 32px;
+  }
+
+  .card-flow,
+  .card,
+  .card-request .content{
+    padding: 24px;
+  }
+
+  .mini-card{
+    padding: 16px;
+    align-items: flex-start;
+  }
+
+  .cta-box{
+    padding: 50px 25px;
+  }
+
+  .cta-box h2{
+    font-size: 34px;
+  }
+
+  .cta-box p{
+    font-size: 16px;
+  }
+
+  .footer .container{
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer-links{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE VIEW
+========================= */
+@media (max-width: 480px){
+
+  .container{
+    padding: 0 14px;
+  }
+
+  .hero h1{
+    font-size: 34px;
+  }
+
+  .hero .cta-group{
+    flex-direction: column;
+  }
+
+  .hero .cta-group .btn{
+    width: 100%;
+  }
+
+  .stats{
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+  }
+
+  .stat-item h3{
+    font-size: 26px;
+  }
+
+  .box-tall{
+    padding: 24px;
+  }
+
+  .section-header h2{
+    font-size: 26px;
+  }
+
+  .card-grid,
+  .flow-container{
+    gap: 16px;
+  }
+
+}
+/* ===== Community problems in pakistan Responsive ===== */
+
+@media (max-width: 992px){
+
+  .community-section{
+    padding: 60px 20px;
+  }
+
+  .community-section .header{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .community-section .header h2{
+    font-size: 34px;
+    line-height: 1.2;
+  }
+
+  .card-grid{
+    display: grid !important;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card{
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px){
+
+  .community-section{
+    padding: 50px 16px;
+  }
+
+  .community-section .header h2{
+    font-size: 28px;
+  }
+
+  .community-section .btn-outline{
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .card{
+    padding: 22px;
+    border-radius: 22px;
+  }
+
+  .card h3{
+    font-size: 20px;
+    line-height: 1.35;
+  }
+
+  .card p{
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .tags,
+  .sub-tags{
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .card-footer{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .btn-detail{
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px){
+
+  .community-section{
+    padding: 40px 14px;
+  }
+
+  .community-section .header h2{
+    font-size: 24px;
+  }
+
+  .card{
+    padding: 18px;
+  }
+
+  .card h3{
+    font-size: 18px;
+  }
+
+  .tag,
+  .sub-tags span{
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .user strong{
+    font-size: 14px;
+  }
+
+  .user span{
+    font-size: 12px;
+  }
+
+  .btn-detail{
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+}
+/* ===== FIXED RESPONSIVE FOR COMMUNITY PROBLEMS SECTION ===== */
+/* Is code ko existing CSS ke bilkul niche paste karo */
+
+/* Desktop default */
+.community-section{
+  width:100%;
+  max-width:1200px;
+  margin:0 auto;
+  padding:80px 24px;
+}
+
+.community-section .header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  margin-bottom:30px;
+}
+
+.community-section .header h2{
+  font-size:48px;
+  line-height:1.15;
+}
+
+.card-grid{
+  display:grid !important;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.card{
+  width:100%;
+  min-width:0;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 992px){
+
+  .community-section .header{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .community-section .header h2{
+    font-size:36px;
+  }
+
+  .card-grid{
+    grid-template-columns:repeat(2,1fr) !important;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px){
+
+  .community-section{
+    padding:60px 18px;
+  }
+
+  .community-section .header h2{
+    font-size:28px;
+  }
+
+  .community-section .btn-outline{
+    width:100%;
+  }
+
+  .card-grid{
+    grid-template-columns:1fr !important;
+    gap:18px;
+  }
+
+  .card{
+    padding:22px !important;
+    border-radius:22px;
+  }
+
+  .card h3{
+    font-size:20px;
+    line-height:1.35;
+  }
+
+  .card p{
+    font-size:14px;
+    line-height:1.6;
+  }
+
+  .tags,
+  .sub-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  .card-footer{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:14px;
+  }
+
+  .btn-detail{
+    width:100%;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px){
+
+  .community-section{
+    padding:50px 14px;
+  }
+
+  .community-section .header h2{
+    font-size:24px;
+  }
+
+  .card{
+    padding:18px !important;
+  }
+
+  .card h3{
+    font-size:18px;
+  }
+
+  .tag,
+  .sub-tags span{
+    font-size:11px;
+    padding:6px 10px;
+  }
+
+  .btn-detail{
+    font-size:13px;
+    padding:12px 16px;
+  }
+}
+        
+        
+    </style>
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar" style="background-color: #f4efe6;">
+<div class="container">
+<div style="display: flex; align-items: center; gap: 40px;">
+<a class="logo" href="#">
+<span>H</span> HelpHub
+                </a>
+<div class="menu">
+<a class="active" href="#">Home</a>
+<a href="explore.html">Explore</a>
+<a href="ranking.html">Leaderboard</a>
+<a href="aicentre.html">AI Center</a>
+</div>
+</div>
+<div class="actions">
+<button class="btn btn-text" onclick="openRanking()">Live community signals</button>
+<button class="btn btn-primary" onclick="openAuth()">Join the platform</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="hero">
+<div class="container">
+<div class="left">
+<div class="tag-event">SMIT GRAND CODING NIGHT 2026</div>
+<h1>Find help faster.<br/>Become help that matters.</h1>
+<p>HelpHub AI connects human expertise with machine intelligence to solve community challenges in real-time. Transparent, verified, and community-driven.</p>
+<div class="cta-group">
+<button class="btn btn-primary">Open product demo <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span></button>
+<button class="btn btn-outline">Post a request</button>
+</div>
+<div class="stats">
+<div class="stat-item">
+<h3>384+</h3>
+<p>Active Members</p>
+</div>
+<div class="stat-item">
+<h3>72+</h3>
+<p>Daily Requests</p>
+</div>
+<div class="stat-item">
+<h3>69+</h3>
+<p>Solved Today</p>
+</div>
+</div>
+</div>
+<div class="right">
+<div class="box-tall">
+<span class="label">LIVE PRODUCT FEEL</span>
+<h2>More than a form.<br/>More like an ecosystem.</h2>
+<p>Every interaction is recorded on our verified graph, building a permanent reputation for contributors.</p>
+<div class="stacked-cards">
+<div class="mini-card">
+<span class="material-symbols-outlined icon">psychology</span>
+<div>
+<h4>AI request intelligence</h4>
+<p>Auto-categorization, urgency detection, tags, rewrite suggestions, and trend snapshots.</p>
+</div>
+</div>
+<div class="mini-card">
+<span class="material-symbols-outlined icon">hub</span>
+<div>
+<h4>Community trust graph</h4>
+<p>Badges, helper rankings, trust score boosts, and visible contribution history.</p>
+</div>
+</div>
+<div class="mini-card">
+<span class="material-symbols-outlined icon">verified</span>
+<div>
+<h4>100% Top trust score</h4>
+<p>Top trust score currently active across the sample mentor network.
+
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Flow Section -->
+<section class="section section-flow">
+<div class="container">
+<div class="section-header" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px;">
+<div style="max-width: 600px;">
+<span>Core Workflow</span>
+<h2>From struggling alone to solving together</h2>
+<a href="#" style="background-color: white; border-radius: 50px; font-weight: 10px;  display: inline-flex; text-decoration: none;
+    color: black;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 0;
+    border-radius: 999px;
+    padding: 14px 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;">Try onboarding AI</a>
+</div>
+<p style="color: var(--secondary); max-width: 340px; font-size: 14px;">Our platform automates the friction out of mutual aid, letting you focus on the solution.</p>
+</div>
+<div class="flow-container">
+<div class="card-flow">
+<div class="icon-box"><span class="material-symbols-outlined">edit_note</span></div>
+<h3>Ask for help clearly</h3>
+<p>Our AI helps refine your request, suggesting tags and categorizing the urgency for maximum visibility.</p>
+</div>
+<div class="card-flow">
+<div class="icon-box"><span class="material-symbols-outlined">person_search</span></div>
+<h3>Discover the right people</h3>
+<p>Match with contributors based on their past success, verified skills, and proximity to your problem.</p>
+</div>
+<div class="card-flow">
+<div class="icon-box"><span class="material-symbols-outlined">analytics</span></div>
+<h3>Track real contribution</h3>
+<p>Watch the progress in real-time with shared milestones and proof-of-work documentation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Requests Section -->
+<style>
+        /* --- CSS START --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f0e6;
+            padding: 40px 20px;
+            color: #1a1a1a;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .featured-label {
+            color: #4a7c6a;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            gap: 20px;
+        }
+
+        h1 {
+            font-size: clamp(22px, 4vw, 36px);
+            font-weight: 700;
+        }
+
+        .view-all-btn {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        /* Responsive Grid */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        /* Card Styling */
+        .card {
+            background: #fdfbf7;
+            border-radius: 28px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .tag-group {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .tag {
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 13px;
+            background: #e9f2ee;
+            color: #4a7c6a;
+        }
+
+        .tag.high { color: #d9534f; background: #fff1f1; }
+        .tag.medium { color: #856404; background: #fff3cd; }
+        .tag.solved { background: #d4edda; color: #155724; }
+
+        h3 {
+            font-size: 20px;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+
+        p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .sub-tags {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+
+        .sub-tags span {
+            background: #e9f2ee;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: #4a7c6a;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .user-meta strong { display: block; font-size: 15px; }
+        .user-meta span { font-size: 13px; color: #888; }
+
+        .details-btn {
+            background: white;
+            border: 1px solid #eee;
+            padding: 12px 22px;
+            border-radius: 35px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+        }
+
+        /* --- RESPONSIVE MEDIA QUERY --- */
+        @media (max-width: 650px) {
+            .header-row {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .view-all-btn { width: 100%; text-align: center; }
+            .card-footer {
+                flex-direction: column;
+                gap: 15px;
+                align-items: flex-start;
+            }
+            .details-btn { width: 100%; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<main class="container">
+    <p class="featured-label">FEATURED REQUESTS</p>
+    
+    <div class="header-row">
+        <h1>Community problems currently in motion</h1>
+        <button class="view-all-btn">View full feed</button>
+    </div>
+
+    <div class="card-grid">
+        <article class="card">
+            <div class="tag-group">
+                <span class="tag">Web Development</span>
+                <span class="tag high">High</span>
+                <span class="tag">Open</span>
+            </div>
+            <h3>Need help making my portfolio responsive before demo day</h3>
+            <p>My HTML/CSS portfolio breaks on tablets and I need layout guidance before tomorrow evening.</p>
+            <div class="sub-tags">
+                <span>HTML/CSS</span><span>Responsive</span><span>Portfolio</span>
+            </div>
+            <footer class="card-footer">
+                <div class="user-meta">
+                    <strong>Sara Noor</strong>
+                    <span>Karachi • 1 helper interested</span>
+                </div>
+                <button class="details-btn">Open details</button>
+            </footer>
+        </article>
+
+        <article class="card">
+            <div class="tag-group">
+                <span class="tag">Design</span>
+                <span class="tag medium">Medium</span>
+                <span class="tag">Open</span>
+            </div>
+            <h3>Looking for Figma feedback on a volunteer event poster</h3>
+            <p>I have a draft poster for a campus community event and want sharper hierarchy, spacing, and CTA copy.</p>
+            <div class="sub-tags">
+                <span>Figma</span><span>Poster</span><span>Design Review</span>
+            </div>
+            <footer class="card-footer">
+                <div class="user-meta">
+                    <strong>Ayesha Khan</strong>
+                    <span>Lahore • 1 helper interested</span>
+                </div>
+                <button class="details-btn">Open details</button>
+            </footer>
+        </article>
+
+        <article class="card">
+            <div class="tag-group">
+                <span class="tag">Career</span>
+                <span class="tag">Low</span>
+                <span class="tag solved">Solved</span>
+            </div>
+            <h3>Need mock interview support for internship applications</h3>
+            <p>Applying to frontend internships and need someone to practice behavioral and technical interview questions with me.</p>
+            <div class="sub-tags">
+                <span>Interview Prep</span><span>Career</span><span>Frontend</span>
+            </div>
+            <footer class="card-footer">
+                <div class="user-meta">
+                    <strong>Sara Noor</strong>
+                    <span>Remote • 2 helpers interested</span>
+                </div>
+                <button class="details-btn">Open details</button>
+                
+            </footer>
+          
+        </article>
+    </div><br>
+    <br>
+      <p>HelpHub AI is built as a premium-feel, multi-page community support product using HTML, CSS, JavaScript.</p>
+</main>
+<script src="app.js"></script>
+</body></html>

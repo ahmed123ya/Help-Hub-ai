@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HelpHub AI - Explore</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#cce8e3",
+                        "on-primary-fixed": "#004841",
+                        "primary-fixed-dim": "#7ae7d8",
+                        "tertiary-fixed": "#b6e7fe",
+                        "on-surface-variant": "#5e605b",
+                        "surface-container": "#efeee9",
+                        "on-error-container": "#6e0a12",
+                        "on-background": "#31332f",
+                        "background": "#fbf9f5",
+                        "secondary": "#4b6460",
+                        "tertiary-container": "#b6e7fe",
+                        "primary-fixed": "#89f5e7",
+                        "surface-tint": "#006b62",
+                        "inverse-surface": "#0e0e0d",
+                        "surface": "#fbf9f5",
+                        "tertiary-dim": "#27596c",
+                        "tertiary": "#346578",
+                        "on-tertiary-fixed-variant": "#2e6073",
+                        "on-tertiary-container": "#235669",
+                        "primary-container": "#89f5e7",
+                        "on-secondary-fixed-variant": "#47605c",
+                        "secondary-fixed": "#cce8e3",
+                        "inverse-primary": "#91feef",
+                        "on-tertiary": "#f2faff",
+                        "on-primary": "#e2fff9",
+                        "surface-container-high": "#e9e8e3",
+                        "error-container": "#fa746f",
+                        "on-primary-fixed-variant": "#00675e",
+                        "tertiary-fixed-dim": "#a8d9ef",
+                        "surface-container-low": "#f5f4ef",
+                        "on-error": "#fff7f6",
+                        "outline": "#7a7b76",
+                        "inverse-on-surface": "#9e9d99",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#a83836",
+                        "primary": "#006b62",
+                        "on-tertiary-fixed": "#084355",
+                        "outline-variant": "#b2b2ad",
+                        "surface-variant": "#e3e3dc",
+                        "primary-dim": "#005e56",
+                        "secondary-dim": "#3f5854",
+                        "secondary-fixed-dim": "#bedad5",
+                        "on-secondary": "#e3fff9",
+                        "on-secondary-container": "#3d5653",
+                        "surface-container-highest": "#e3e3dc",
+                        "surface-dim": "#dadad4",
+                        "surface-bright": "#fbf9f5",
+                        "on-secondary-fixed": "#2b4440",
+                        "error-dim": "#67040d",
+                        "on-primary-container": "#005c54",
+                        "on-surface": "#31332f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f5f4ef 0%, #fbf9f5 100%);
+            min-height: max(884px, 100dvh);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-[#fbf9f5] dark:bg-slate-950 sticky top-0 z-40 w-full">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-on-primary text-xl" data-icon="hub">hub</span>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] tracking-tight text-xl font-bold text-teal-700 dark:text-teal-500">HelpHub AI</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors duration-300 font-['Plus_Jakarta_Sans']" href="#">Dashboard</a>
+<a class="text-teal-700 dark:text-teal-400 font-bold border-b-2 border-teal-600 font-['Plus_Jakarta_Sans']" href="#">Explore</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors duration-300 font-['Plus_Jakarta_Sans']" href="ranking.html">Leaderboard</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors duration-300 font-['Plus_Jakarta_Sans']" href="notification.html">Notifications</a>
+</nav>
+
+</div>
+</header>
+<main class="px-4 pt-4 max-w-7xl mx-auto space-y-6">
+<!-- Hero Banner -->
+<section class="bg-[#2A3032] rounded-xl p-8 relative overflow-hidden text-white shadow-2xl">
+<div class="relative z-10">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-primary-fixed mb-2 block">EXPLORE / FEED</span>
+<h2 class="font-headline text-3xl font-extrabold leading-tight mb-4 tracking-tight max-w-lg">Browse help requests with filterable community context.</h2>
+<p class="text-outline-variant text-sm max-w-sm font-body">Find high-impact opportunities to contribute and grow your skills within the AI ecosystem.</p>
+</div>
+<div class="absolute -right-12 -bottom-12 w-64 h-64 bg-primary opacity-20 blur-3xl rounded-full"></div>
+<div class="absolute right-8 top-1/2 -translate-y-1/2 opacity-10">
+<span class="material-symbols-outlined text-[120px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</section>
+<!-- Two Column Content Grid -->
+<div class="flex flex-col md:flex-row gap-6 items-start">
+<!-- Filters Section (Left Column) -->
+<aside class="w-full md:w-[30%] sticky md:top-24">
+<section class="bg-surface-container-lowest rounded-lg p-6 shadow-sm">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline text-lg font-bold">Refine the feed</h3>
+<span class="material-symbols-outlined text-primary">tune</span>
+</div>
+<div class="space-y-6">
+<div class="space-y-1.5">
+<label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant px-1">Category</label>
+<div class="bg-surface-container-low rounded-md px-4 py-3 flex items-center justify-between">
+<span class="text-sm font-medium">All categories</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant px-1">Urgency</label>
+<div class="bg-surface-container-low rounded-md px-4 py-3 flex items-center justify-between">
+<span class="text-sm font-medium">All urgency levels</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant px-1">Skills</label>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-medium">React</span>
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-medium">Figma</span>
+<span class="bg-surface-container-high text-on-surface-variant px-3 py-1 rounded-full text-xs font-medium">Git/GitHub</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant px-1">Location</label>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="border border-outline-variant text-on-surface-variant px-3 py-1 rounded-full text-xs font-medium">Karachi</span>
+<span class="border border-outline-variant text-on-surface-variant px-3 py-1 rounded-full text-xs font-medium">Lahore</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-medium">Remote</span>
+</div>
+</div>
+</div>
+</section>
+</aside>
+<!-- Feed Section (Right Column) -->
+<section class="w-full md:w-[70%] space-y-4">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-lg p-6 shadow-sm border border-transparent hover:border-primary/10 transition-all">
+<div class="flex items-center gap-2 mb-3">
+<span class="bg-tertiary-container text-on-tertiary-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Web Development</span>
+<span class="bg-error-container text-on-error-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">High</span>
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Solved</span>
+</div>
+<h4 class="font-headline text-xl font-bold mb-2">Need help</h4>
+<p class="text-on-surface-variant text-sm mb-4">helpn needed</p>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container-low">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center text-[10px] font-bold">AK</div>
+<span class="text-xs font-medium">Ayesha Khan</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-medium uppercase tracking-wider">Karachi • 1 helper interested</span>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-lg p-6 shadow-sm border border-transparent hover:border-primary/10 transition-all">
+<div class="flex items-center gap-2 mb-3">
+<span class="bg-tertiary-container text-on-tertiary-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Web Development</span>
+<span class="bg-error-container text-on-error-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">High</span>
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Solved</span>
+</div>
+<h4 class="font-headline text-xl font-bold mb-2">Need help making my portfolio responsive before demo day</h4>
+<p class="text-on-surface-variant text-sm mb-4 line-clamp-2">My HTML/CSS portfolio breaks on tablets and I need layout guidance to ensure everything stacks correctly...</p>
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] font-medium text-primary px-2 py-1 bg-primary/5 rounded">#HTML/CSS</span>
+<span class="text-[10px] font-medium text-primary px-2 py-1 bg-primary/5 rounded">#Responsive</span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container-low">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed flex items-center justify-center text-[10px] font-bold">SN</div>
+<span class="text-xs font-medium">Sara Noor</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-medium uppercase tracking-wider">Remote • 3 helpers interested</span>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest rounded-lg p-6 shadow-sm border border-transparent hover:border-primary/10 transition-all">
+<div class="flex items-center gap-2 mb-3">
+<span class="bg-primary-container text-on-primary-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Design</span>
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Medium</span>
+<span class="bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Open</span>
+</div>
+<h4 class="font-headline text-xl font-bold mb-2">Looking for Figma feedback on a volunteer event poster</h4>
+<p class="text-on-surface-variant text-sm mb-4 line-clamp-2">I have a draft poster for a campus community event and need someone to help with typography and color contrast...</p>
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] font-medium text-primary px-2 py-1 bg-primary/5 rounded">#Figma</span>
+<span class="text-[10px] font-medium text-primary px-2 py-1 bg-primary/5 rounded">#Poster</span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container-low">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center text-[10px] font-bold">AK</div>
+<span class="text-xs font-medium">Ayesha Khan</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-medium uppercase tracking-wider">Lahore • 0 helpers interested</span>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface-container-lowest rounded-lg p-6 shadow-sm border border-transparent hover:border-primary/10 transition-all">
+<div class="flex items-center gap-2 mb-3">
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Career</span>
+<span class="bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Low</span>
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide">Solved</span>
+</div>
+<h4 class="font-headline text-xl font-bold mb-2">Need mock interview support for internship applications</h4>
+<p class="text-on-surface-variant text-sm mb-4 line-clamp-2">Applying to frontend internships and need someone to practice common JS and technical interview questions...</p>
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] font-medium text-primary px-2 py-1 bg-primary/5 rounded">#Interview Prep</span>
+<span class="text-[10px] font-medium text-primary px-2 py-1 bg-primary/5 rounded">#Frontend</span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container-low">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed flex items-center justify-center text-[10px] font-bold">SN</div>
+<span class="text-xs font-medium">Sara Noor</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-medium uppercase tracking-wider">Remote • 5 helpers interested</span>
+</div>
+</article>
+</section>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center pb-6 pt-3 px-4 md:hidden bg-[#fbf9f5]/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-2xl rounded-t-[32px]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:bg-teal-50/50 dark:hover:bg-teal-900/20" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-teal-50 dark:bg-teal-900/30 text-teal-700 dark:text-teal-300 rounded-full px-6 py-2" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="explore" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:bg-teal-50/50 dark:hover:bg-teal-900/20" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="leaderboard">leaderboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest">Leaderboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:bg-teal-50/50 dark:hover:bg-teal-900/20" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="notifications">notifications</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest">Notifications</span>
+</a>
+</nav>
+</body></html>
